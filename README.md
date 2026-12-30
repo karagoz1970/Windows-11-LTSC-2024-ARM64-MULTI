@@ -133,7 +133,37 @@ Previously created custom ISO:
 
 ## Screenshots
 
-Installation screenshots will be added.
+Windows 11 LTSC 2024 ARM64 – Installation Gallery
+
+🇹🇷 Kurulum görüntüleri
+🇩🇪 Installationsbilder
+🇬🇧 Installation screenshots
+
+![Screenshot 01](1.png)
+
+![Screenshot 02](2.png)
+
+![Screenshot 03](3.png)
+
+![Screenshot 04](4.png)
+
+![Screenshot 05](5.png)
+
+![Screenshot 06](6.png)
+
+![Screenshot 07](7.png)
+
+![Screenshot 08](8.png)
+
+![Screenshot 09](9.png)
+
+![Screenshot 10](10.png)
+
+![Screenshot 11](11.png)
+
+![Screenshot 12](12.png)
+
+![Screenshot 13](13.png)
 
 ## Documentation
 
