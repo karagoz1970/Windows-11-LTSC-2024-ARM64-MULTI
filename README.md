@@ -4,6 +4,12 @@
 
 🇹🇷 Türkçe | 🇩🇪 Deutsch | 🇬🇧 English
 
+### 📘 Technical Documentation
+
+•⁠  ⁠[Teknik Yapım Kılavuzu (İngilizce)](BUILD-GUIDE.md)
+•⁠  ⁠[Technische Dokumentation (Englisch)](BUILD-GUIDE.md)
+•⁠  ⁠[Technical Build Guide (English)](BUILD-GUIDE.md)
+
 ---
 
 ## 🇹🇷 Türkçe
